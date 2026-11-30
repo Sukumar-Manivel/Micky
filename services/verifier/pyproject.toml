@@ -14,7 +14,7 @@ dependencies = [
   "pydantic-settings>=2.4",
   "pillow>=11.0",
   "ImageHash>=4.3",
-  "c2pa-python>=0.38,<0.39",
+  "c2pa-python>=0.38,<0.40",
 ]
 
 [project.optional-dependencies]
